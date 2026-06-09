@@ -1,0 +1,22 @@
+{
+  "_doc": "北京高中地理课件全局文字样式表单——唯一样式来源，渲染一律查表，禁止 build 里写死字号/颜色。值来自参考PPT「第2讲季风环流」逐run拆解。sz=磅, 颜色=RGB十六进制, ea=中文字体, latin=西文字体。",
+  "page": {"w_in": 10.0, "h_in": 7.5, "_note": "4:3 画幅，非16:9"},
+  "fonts": {"serif": "华文中宋", "serif_latin": "STZhongsong", "kai": "楷体", "kai_latin": "KaiTi", "sans": "微软雅黑"},
+  "colors": {"ink": "000000", "red": "FF0000", "gray": "595959", "ai": "C00000"},
+  "styles": {
+    "cover_title":   {"sz": 36, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "center"},
+    "kaodian_title": {"sz": 36, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "center"},
+    "tier_title":    {"sz": 36, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "center"},
+    "page_label":    {"sz": 10, "bold": false, "color": "595959", "ea": "微软雅黑", "latin": "Arial", "align": "right", "ls": 1.0},
+    "source":        {"sz": 20, "bold": false, "color": "FF0000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.5},
+    "material":      {"sz": 20, "bold": false, "color": "000000", "ea": "楷体",     "latin": "KaiTi",       "align": "left", "ls": 1.5},
+    "stem":          {"sz": 20, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.5},
+    "option":        {"sz": 20, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.5},
+    "answer_label":  {"sz": 20, "bold": false, "color": "FF0000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.0},
+    "answer_body":   {"sz": 20, "bold": false, "color": "000000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.5},
+    "answer_correct":{"sz": 20, "bold": true,  "color": "FF0000", "ea": "华文中宋", "latin": "STZhongsong", "align": "left", "ls": 1.5},
+    "ai_note":       {"sz": 12, "bold": false, "color": "C00000", "ea": "楷体",     "latin": "KaiTi",       "align": "left"},
+    "stars":         {"sz": 18, "bold": false, "color": "4B8DB5", "ea": "微软雅黑", "latin": "Arial",       "align": "left"}
+  },
+  "ai_note_text": "（AI 生成 · 待老师审核修改）"
+}

@@ -1,0 +1,32 @@
+{
+  "_doc": "虚拟模版——地理无独立PPT模版，本表从参考PPT各页型提取固定槽位坐标(英寸 L上T左W宽H高)，作为 build_pptx.py 排版基准。全片无品牌背景图，封面/分隔页纯居中大字重建。",
+  "page": {"w": 10.0, "h": 7.5},
+  "slots": {
+    "page_label": {"L": 8.77, "T": 0.22, "W": 1.07, "H": 0.26},
+    "center_title": {"L": 0.5, "T": 3.25, "W": 9.0, "H": 1.01},
+
+    "choice": {
+      "source":   {"L": 0.17, "T": 0.55, "W": 6.66, "H": 0.60},
+      "material": {"L": 0.17, "T": 1.02, "W": 5.95, "H": 2.40},
+      "image":    {"L": 6.18, "T": 1.19, "W": 3.50, "H": 2.32},
+      "stem":     {"L": 0.31, "T": 3.52, "W": 9.38, "H": 3.60},
+      "answer":   {"L": 0.31, "T": 5.60, "W": 9.38, "H": 1.70}
+    },
+    "essay_q": {
+      "source":   {"L": 0.17, "T": 0.55, "W": 6.66, "H": 0.60},
+      "material": {"L": 0.17, "T": 1.02, "W": 9.67, "H": 1.70},
+      "image":    {"L": 2.91, "T": 2.64, "W": 4.18, "H": 3.41},
+      "stem":     {"L": 0.30, "T": 6.02, "W": 9.04, "H": 1.30}
+    },
+    "essay_a": {
+      "label": {"L": 0.73, "T": 2.46, "W": 8.92, "H": 0.44},
+      "body":  {"L": 0.73, "T": 2.90, "W": 8.92, "H": 4.00}
+    }
+  },
+  "fixtures": {
+    "cover": "纯textbox: center_title 槽放 <讲次> <subject><title>，cover_title 样式",
+    "kaodian_div": "纯textbox: center_title 槽放 考点N + 考点名，kaodian_title 样式",
+    "tier_div": "纯textbox: center_title 槽放 难度档名(基础巩固/能力拔高/高考演练)，tier_title 样式",
+    "end": "纯textbox: center_title 槽放 本节课结束，cover_title 样式"
+  }
+}
