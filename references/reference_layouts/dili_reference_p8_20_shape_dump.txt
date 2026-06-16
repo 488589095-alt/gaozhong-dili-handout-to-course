@@ -1,0 +1,135 @@
+source=/Users/gaotu/Downloads/地理课件参考范式1.0 (1).pptx
+slide_size=25.4cm x 19.05cm
+
+## Slide 8 (2 shapes)
+- 00 text        sp  'Text 0'                     x=5.78 y=8.11 w=13.84 h=2.05 font=宋体 48.0 color=None text=常见排版格式参考
+- 01 image       pic 'Image 14'                   x=23.53 y=0.00 w=0.83 h=0.73 font=None None color=None text=
+
+## Slide 9 (8 shapes)
+- 00 options     sp  '文本框 16'                     x=0.74 y=5.41 w=23.80 h=7.63 font=宋体 20.0 color=None text=3．符合航天员驻留期间空间站绕太阳运动角速度大小变化的是 / 	   /  /  /  /  / 	   A．①                       B．②                C． ③                     D．④
+- 01 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 02 image       pic '_x00003e46fd403cec4c91844e58eb0b9f6dc0' x=2.40 y=7.29 w=18.84 h=4.60 font=None None color=None text=
+- 03 source      sp  'Text 3'                     x=1.00 y=0.49 w=4.76 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2022 · 广东卷
+- 04 material    sp  '文本框 21'                     x=0.80 y=2.00 w=23.80 h=3.32 font=楷体 20.0 color=None text=2021年10月16日，神舟十三号载人飞船在酒泉卫星发射中心成功发射，将我国3名航天员顺利送入距离地表约400km的中国空间站。2022年4月16日，航天员安全返回地球。据此，完成下题。
+- 05 shape       sp  '对角圆角矩形 23'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 06 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义014页
+- 07 image       pic 'Image 4'                    x=5.76 y=0.97 w=3.40 h=0.70 font=None None color=None text=
+
+## Slide 10 (12 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 material    sp  '文本框 8'                      x=0.80 y=2.00 w=15.50 h=6.52 font=楷体 20.0 color=None text=2022年4月27日黎明时分，某地出现金星、火星、木星与土星“四星伴月”的天文现象。此时中国空间站过境该地上空，与“四星伴月”同框，形成壮美景观。下图为“某时刻中国空间站在轨位置上方俯视示意图”。据此完成下面小题。
+- 02 options     sp  '文本框 11'                     x=0.86 y=8.60 w=23.80 h=8.01 font=宋体 20.0 color=None text=7．与图示时刻中国空间站在轨位置相符的是 /  /  /  /  /  /        A．                       B．                        C．                        D．
+- 03 image       pic 'Image 4'                    x=5.67 y=0.98 w=3.40 h=0.70 font=None None color=None text=
+- 04 source      sp  'Text 3'                     x=1.00 y=0.50 w=4.67 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2023 · 江苏卷
+- 05 image       pic '_x00000175637ecec648ed99e1f36d414b02ef' x=16.43 y=1.92 w=8.30 h=7.73 font=None None color=None text=
+- 06 image       pic '_x000001a44cc7663b4b3fb759e3e69e38aef8' x=2.72 y=10.22 w=4.43 h=4.90 font=None None color=None text=
+- 07 image       pic '_x00004e64c974e4714eb79e146f2b58ab98b6' x=8.33 y=10.22 w=4.43 h=4.90 font=None None color=None text=
+- 08 image       pic '_x000043792d1454424578bfda2bec0af22c8f' x=13.73 y=10.28 w=4.43 h=4.80 font=None None color=None text=
+- 09 image       pic '_x0000af7bf8f490d24447a99c005f2ea47b16' x=19.13 y=10.32 w=4.43 h=4.90 font=None None color=None text=
+- 10 shape       sp  '对角圆角矩形 14'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 11 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义104页
+
+## Slide 11 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=3.32 font=楷体 20.0 color=None text=小明在国庆节期间去景区旅游，下图是在该景区某地的手机截图（时间为北京时间），此时他把美景拍照发到了朋友圈，发出后立即得到了某国际友人的点赞。据此，完成下题。
+- 02 options     sp  '文本框 11'                     x=0.80 y=5.40 w=23.80 h=5.73 font=宋体 20.0 color=None text=7．与图示时刻中国空间站在轨位置相符的是 /       A．纽约（40.72°N，74°W） /       B．东京（35.68°N，139.73°E） /       C．多哈（25.26°N，51.56°E）	 /       D．伦敦（51.5°N，0.11°E）
+- 03 image       pic 'Image 4'                    x=10.62 y=1.03 w=3.64 h=0.75 font=None None color=None text=
+- 04 source      sp  'Text 3'                     x=1.00 y=0.50 w=9.62 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2024 · 湖南长郡中学高二期中
+- 05 image       pic '_x00003af692abfe4e4570a78bb7e3b044f585' x=16.22 y=5.54 w=7.75 h=11.06 font=None None color=None text=
+- 06 shape       sp  '对角圆角矩形 14'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 07 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义344页
+
+## Slide 12 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=5.45 font=楷体 20.0 color=None text=2020年5月27日上午11点整，中国珠峰高程测量登山队将五星红旗插上世界最高峰峰顶，实现了四十五年后我国测绘队员的再次登顶。从位于5 200 m的大本营向上，队员们要经过甲、乙、丙、丁四个营地如图。其中一个营地由于空气流通不畅，容易引起高原反应，被称为“魔鬼营地”。据此，完成下题。
+- 02 options     sp  '文本框 11'                     x=0.86 y=7.53 w=23.80 h=6.74 font=宋体 20.0 color=None text=7．5月27日位于28°N的温州昼长为13时44分，该日珠峰顶部（28°N，87°E）日出时刻在北京时间 /       A．7:20以前	 /       B．7:20～7:39	 /       C．7:40～8:00 /       D．8:00以后 /  / 	   /  /  /  /  / 	  A．①③                B．①② ...
+- 03 image       pic 'Image 4'                    x=4.37 y=1.03 w=3.64 h=0.75 font=None None color=None text=
+- 04 source      sp  'Text 3'                     x=1.00 y=0.50 w=3.37 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=经典真题
+- 05 image       pic '_x000071f12bdcbc4b48b7bb4d42b7fbd8c973' x=13.79 y=8.86 w=9.94 h=8.99 font=None None color=None text=
+- 06 shape       sp  '对角圆角矩形 4'                   x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 07 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义128页
+
+## Slide 13 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=3.32 font=楷体 20.0 color=None text=据报道，北京时间2021年4月29日，包括搭载我国空间站天和核心舱的长征5号B等三枚运载火箭先后发射升空。三个发射场均位于海岸线附近。下表为三枚运载火箭发射的相关信息。据此，完成下题。
+- 02 options     sp  '文本框 11'                     x=0.80 y=9.88 w=23.80 h=7.37 font=宋体 20.0 color=None text=9．三枚火箭发射离开地球表面的先后顺序为 /       A．长征5号B、织女星、猎鹰9号 /       B．长征5号B、猎鹰9号、织女星 /       C．织女星、长征5号B、猎鹰9号 /       D．织女星、猎鹰9号、长征5号B
+- 03 image       pic 'Image 4'                    x=4.37 y=1.03 w=3.64 h=0.75 font=None None color=None text=
+- 04 source      sp  'Text 3'                     x=1.00 y=0.50 w=3.37 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=经典真题
+- 05 image       pic '图片 1'                       x=1.31 y=5.64 w=23.35 h=3.88 font=None None color=None text=
+- 06 shape       sp  '对角圆角矩形 4'                   x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 07 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义087页
+
+## Slide 14 (9 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=5.45 font=楷体 20.0 color=None text=灵璧石产于安徽省灵璧县，该地在震旦纪期间为一片浅海海滨，在海相沉积作用（海洋环境下，近海海洋动力过程产生的一系列沉积）下发育成各类岩石矿体。进入古生代发生了燕山运动，伴有火山喷发活动，原有岩石在高温作用下形成现在的灵璧石。下图为灵璧石图和岩石圈物质循环图。据此，完成下面小题。
+- 02 options     sp  '文本框 11'                     x=0.80 y=13.00 w=23.80 h=2.67 font=宋体 20.0 color=None text=13．灵璧石成因按所属岩石类型及地质作用搭配正确的是 /       A．甲—④            B．乙—⑤            C．丙—⑥           D．丁—②
+- 03 source      sp  'Text 3'                     x=1.00 y=0.50 w=9.69 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2025 · 山东济南一中高二期末
+- 04 image       pic 'Image 4'                    x=10.69 y=1.03 w=3.64 h=0.75 font=None None color=None text=
+- 05 image       pic '_x0000bb52257130c740849cc031443eb3dd51' x=5.26 y=7.81 w=6.72 h=4.62 font=None None color=None text=
+- 06 image       pic '_x00009b3b88de850c4fe4a02092e707609ce2' x=12.70 y=7.81 w=8.84 h=4.75 font=None None color=None text=
+- 07 shape       sp  '对角圆角矩形 14'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 08 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义066页
+
+## Slide 15 (10 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 shape       sp  '对角圆角矩形 6'                   x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 02 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义133页
+- 03 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=2.25 font=楷体 20.0 color=None text=2022年国庆节期间，北京某中学的学生记录了8天室外气温、气压值，并结合天气预报整理出下列图表。据此，完成下面小题。
+- 04 options     sp  '文本框 11'                     x=0.81 y=9.18 w=23.80 h=4.42 font=宋体 20.0 color=None text=3．2022年国庆节期间影响北京的天气系统是 /  /  /  /  /       A．①                    B．②                    C．③                    D．④
+- 05 source      sp  'Text 3'                     x=1.00 y=0.50 w=10.41 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2024 · 河南省实验中学高二期中
+- 06 image       pic 'Image 4'                    x=11.41 y=1.02 w=3.64 h=0.75 font=None None color=None text=
+- 07 image       pic '图片 1'                       x=0.65 y=4.59 w=24.01 h=4.24 font=None None color=None text=
+- 08 image       pic '_x0000f283a7f22f36446fa999d5537d28c996' x=1.69 y=11.47 w=12.93 h=3.60 font=None None color=None text=
+- 09 image       pic '_x0000eb09dad7548940109a5cb23eca1b3171' x=16.41 y=10.44 w=7.29 h=5.04 font=None None color=None text=
+
+## Slide 16 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 shape       sp  '对角圆角矩形 6'                   x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 02 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义004页
+- 03 material    sp  '文本框 8'                      x=0.80 y=2.00 w=11.90 h=8.70 font=楷体 20.0 color=None text=维多利亚湖位于非洲的东非大裂谷内，湖面海拔1134米，是非洲最大的湖泊。维多利亚湖的水源主要有卡盖拉河、马拉河等河流注入。维多利亚湖唯一的出口是位于湖泊北岸的维多利亚尼罗河，该处排水量每秒达600立方米。图示维多利亚湖水系。据此，完成下面小题。
+- 04 options     sp  '文本框 11'                     x=0.80 y=10.78 w=23.80 h=4.42 font=宋体 20.0 color=None text=13．从维多利亚湖最初形成到水量稳定前，维多利亚湖 /       A．蒸发量逐渐加大，外流径流量逐渐增大 /       B．蒸发量逐渐减小，外流径流量逐渐增大 /       C．蒸发量逐渐加大，外流径流量逐渐减小 /       D．蒸发量逐渐减小，外流径流量逐渐减小
+- 05 source      sp  'Text 3'                     x=1.00 y=0.50 w=6.82 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2024 · 安徽六安模拟
+- 06 image       pic 'Image 4'                    x=7.82 y=1.02 w=3.64 h=0.75 font=None None color=None text=
+- 07 image       pic '图片 9'                       x=13.19 y=2.43 w=11.41 h=7.98 font=None None color=None text=
+
+## Slide 17 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 shape       sp  '对角圆角矩形 6'                   x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 02 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义123页
+- 03 material    sp  '文本框 8'                      x=0.80 y=2.00 w=23.80 h=4.42 font=KaiTi 20.0 color=None text=的的喀喀湖位于安第斯山脉的盆地中，是南美洲地势最高、面积最大的湖泊。湖面海拔3821m，平均水深140～180米，最深达280米，终年不冻，湖水通过河流与波波湖相通。湖泊周围群山环绕，峰顶常年积雪。图示的的喀喀湖周边自然环境。据此，完成下面小题。
+- 04 options     sp  '文本框 11'                     x=0.86 y=6.50 w=23.80 h=10.11 font=宋体 20.0 color=None text=8．的的喀喀湖终年不冻的主要原因是 /       ①地处中纬地区，气温较高			 /       ②湖泊周围多火山，地热丰富 /       ③周围群山环抱，阻挡冷气流的侵袭	 /       ④湖泊面积大，盐度低，不易结冰 /       A．①② /       B．①④	 /       C．②③		 /       D．③④
+- 05 source      sp  'Text 3'                     x=1.00 y=0.50 w=10.41 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2024 · 重庆市巴蜀中学高二期末
+- 06 image       pic 'Image 4'                    x=11.41 y=1.02 w=3.64 h=0.75 font=None None color=None text=
+- 07 image       pic '图片 3'                       x=13.92 y=6.65 w=10.74 h=8.97 font=None None color=None text=
+
+## Slide 18 (9 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 question    sp  '文本框 11'                     x=0.80 y=15.70 w=23.80 h=1.38 font=宋体 20.0 color=None text=（1）富塔贾隆高原被称为尼日尔河“水塔”，请分析原因。（3分）
+- 02 image       pic 'Image 4'                    x=4.60 y=1.02 w=3.60 h=0.74 font=None None color=None text=
+- 03 shape       sp  '对角圆角矩形 18'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 04 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义204页
+- 05 source      sp  'Text 3'                     x=1.00 y=0.49 w=3.60 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=经典真题
+- 06 material    sp  '文本框 21'                     x=0.80 y=2.00 w=23.80 h=5.49 font=KaiTi 20.0 color=None text=11．阅读材料，完成下列要求。 / 尼日尔河源于富塔贾隆高原，注入几内亚湾，全长约4200km，流域面积210万km²，在塞古—迪雷间的盆地形成大型内陆三角洲，在几内亚湾发育了巨型河口三角洲。下图为“尼日尔河流域及降水分布示意图”，下表为“尼日尔河部分水文站年径流量与年输沙量统计表”。
+- 07 image       pic '图片 4'                       x=0.80 y=7.72 w=10.19 h=7.21 font=None None color=None text=
+- 08 image       pic '图片 2'                       x=11.06 y=10.04 w=13.97 h=2.57 font=None None color=None text=
+
+## Slide 19 (9 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 question    sp  '文本框 11'                     x=0.80 y=10.79 w=23.80 h=3.35 font=宋体 20.0 color=None text=（3）刚果河流域的协作开发与保护涵盖多个领域，从自然资源协作开发与环境保护的角度，在下表中列出流域内各国可以开展合作的两个项目，并阐述其具体措施。（6分）
+- 02 image       pic 'Image 4'                    x=10.60 y=0.95 w=3.60 h=0.74 font=None None color=None text=
+- 03 shape       sp  '对角圆角矩形 18'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 04 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义204页
+- 05 source      sp  'Text 3'                     x=1.00 y=0.49 w=9.60 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=2025 · 重庆巴蜀中学高二期中
+- 06 material    sp  '文本框 21'                     x=0.80 y=2.00 w=13.40 h=8.70 font=KaiTi 20.0 color=None text=12．阅读材料，完成下列要求。 / 刚果河流经非洲中西部多个国家，流域内分布大面积雨林，植被覆盖率高达80%以上（近年来有下降趋势）。流域内铜、钴、锡、铀、锰、钽等矿产资源的储量都居世界前列。刚果河流域产业以自然资源开发为主，农业、林业、矿业和能源为经济支柱。右图为刚果河水系图。
+- 07 image       pic '图片 5'                       x=14.02 y=2.42 w=11.06 h=7.86 font=None None color=None text=
+- 08 image       pic '图片 4'                       x=2.94 y=14.30 w=18.93 h=3.81 font=None None color=None text=
+
+## Slide 20 (8 shapes)
+- 00 shape       sp  'Text 0'                     x=0.74 y=2.43 w=8.11 h=7.09 font=None None color=None text=
+- 01 question    sp  '文本框 11'                     x=0.80 y=13.27 w=23.80 h=2.29 font=宋体 20.0 color=None text=（1）不列颠哥伦比亚省境内海岸山脉十分破碎，其末端多伸入海洋中，使大海之中岛屿林立，试描述其形成的地质作用过程。（8分）
+- 02 image       pic 'Image 4'                    x=4.60 y=1.02 w=3.60 h=0.74 font=None None color=None text=
+- 03 shape       sp  '对角圆角矩形 18'                  x=22.35 y=0.38 w=2.73 h=1.01 font=None None color=None text=
+- 04 page_badge  sp  'Text 1'                     x=22.35 y=0.53 w=2.73 h=0.73 font=Alibaba PuHuiTi R 14.0 color=FFA220 text=讲义204页
+- 05 text        sp  'Text 3'                     x=1.00 y=0.49 w=3.60 h=1.42 font=Alibaba PuHuiTi R 20.0 color=FFC000 text=典型例题
+- 06 material    sp  '文本框 21'                     x=0.80 y=2.00 w=13.21 h=10.83 font=KaiTi 20.0 color=None text=11．阅读材料，完成下列要求。 / 加拿大作为世界面积第二大的国家，共划分为十个省、三个地区。其中不列颠哥伦比亚省位于加拿大西海岸，濒临太平洋，总面积超过中国东南数省之和。大熊森林地处加拿大西部不列颠哥伦比亚省，自西海岸的一系列海岛到海岸山脉西侧，是世界上现存面积最大的温带雨林。雨林中乔木高大茂密，林间生长了大量湿生苔藓。右图是不列颠哥伦比亚省地形图。
+- 07 image       pic '图片 7'                       x=13.71 y=2.43 w=10.96 h=10.49 font=None None color=None text=
